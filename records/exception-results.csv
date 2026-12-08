@@ -1,0 +1,147 @@
+"started_at","case","input","command","expected_failure","passed","exit_code","elapsed_seconds","output"
+"2026-12-08T13:24:07.5329836+08:00","missing","C:\Users\ASUS\Desktop\humantalk\cli-tests\prepared\missing-input.md","& ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\.venv\Scripts\humantalk.exe"" ""polish"" ""C:\Users\ASUS\Desktop\humantalk\cli-tests\prepared\missing-input.md"" ""--gguf"" ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk-12b-Q8_0.gguf"" ""--json"" ""-q""","True","True","1","0.16","humantalk.exe : Traceback (most recent call last):
+所在位置 C:\Users\ASUS\Desktop\humantalk\cli-tests\prepared\run-exception.ps1:31 字符: 16
++ $stdoutLines = & $cli @cliArgs 2> $stderrPath
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File ""<frozen runpy>"", line 203, in _run_module_as_main
+  File ""<frozen runpy>"", line 88, in _run_code
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\.venv\Scripts\humantalk.exe\__main__.py"",
+ line 5, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk\cli.py"", line 199, in main
+    a.func(a)
+    ~~~~~~^^^
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk\cli.py"", line 40, in cmd_polish
+    text = sys.stdin.read() if a.input in (None, ""-"") else Path(a.input).read_text(encoding=""utf-8"")
+                                                           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py"", line 787, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py"", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ASUS\\Desktop\\humantalk\\cli-tests\\prepared
+\\missing-input.md'"
+"2026-12-08T13:25:02.6939645+08:00","missing","C:\Users\ASUS\Desktop\humantalk\cli-tests\prepared\missing-input.md","& ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\.venv\Scripts\humantalk.exe"" ""polish"" ""C:\Users\ASUS\Desktop\humantalk\cli-tests\prepared\missing-input.md"" ""--gguf"" ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk-12b-Q8_0.gguf"" ""--json"" ""-q""","True","True","1","1.02","Traceback (most recent call last):
+  File ""<frozen runpy>"", line 203, in _run_module_as_main
+  File ""<frozen runpy>"", line 88, in _run_code
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\.venv\Scripts\humantalk.exe\__main__.py"", line 5, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk\cli.py"", line 199, in main
+    a.func(a)
+    ~~~~~~^^^
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk\cli.py"", line 40, in cmd_polish
+    text = sys.stdin.read() if a.input in (None, ""-"") else Path(a.input).read_text(encoding=""utf-8"")
+                                                           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py"", line 787, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py"", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ASUS\\Desktop\\humantalk\\cli-tests\\prepared\\missing-input.md'"
+"2026-12-08T13:26:20.3070394+08:00","empty","C:\Users\ASUS\Desktop\humantalk\cli-tests\prepared\empty.txt","& ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\.venv\Scripts\humantalk.exe"" ""polish"" ""C:\Users\ASUS\Desktop\humantalk\cli-tests\prepared\empty.txt"" ""--gguf"" ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk-12b-Q8_0.gguf"" ""--json"" ""-q""","True","True","1","1.02","[humantalk] error: the input is empty"
+"2026-12-08T13:26:33.1663776+08:00","bad-backend","C:\Users\ASUS\Desktop\humantalk\cli-tests\prepared\sample.txt","& ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\.venv\Scripts\humantalk.exe"" ""polish"" ""C:\Users\ASUS\Desktop\humantalk\cli-tests\prepared\sample.txt"" ""--backend"" ""invalid"" ""--json"" ""-q""","True","True","2","1.01","usage: humantalk polish [-h] [-o OUTPUT]
+                        [--backend {auto,transformers,llamacpp}] [--repo REPO]
+                        [--quant QUANT] [--gguf GGUF]
+                        [--llama-server LLAMA_SERVER]
+                        [--server-url SERVER_URL] [--model MODEL]
+                        [--max-chars MAX_CHARS] [--no-split] [--no-retry]
+                        [--json] [-q]
+                        [input]
+humantalk polish: error: argument --backend: invalid choice: 'invalid' (choose from 'auto', 'transformers', 'llamacpp')"
+"2026-12-08T16:23:09.3965133+08:00","utf16","C:\Users\ASUS\Desktop\humantalk\cli-tests\prepared\inputs\utf16.txt","& ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\.venv\Scripts\humantalk.exe"" ""polish"" ""C:\Users\ASUS\Desktop\humantalk\cli-tests\prepared\inputs\utf16.txt"" ""--gguf"" ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk-12b-Q8_0.gguf"" ""--json"" ""-q""","True","True","1","0.23","Traceback (most recent call last):
+  File ""<frozen runpy>"", line 203, in _run_module_as_main
+  File ""<frozen runpy>"", line 88, in _run_code
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\.venv\Scripts\humantalk.exe\__main__.py"", line 5, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk\cli.py"", line 199, in main
+    a.func(a)
+    ~~~~~~^^^
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk\cli.py"", line 40, in cmd_polish
+    text = sys.stdin.read() if a.input in (None, ""-"") else Path(a.input).read_text(encoding=""utf-8"")
+                                                           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py"", line 788, in read_text
+    return f.read()
+           ~~~~~~^^
+  File ""<frozen codecs>"", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte"
+"2026-12-08T16:23:09.7004611+08:00","unreachable-server","C:\Users\ASUS\Desktop\humantalk\cli-tests\prepared\inputs\sample.txt","& ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\.venv\Scripts\humantalk.exe"" ""polish"" ""C:\Users\ASUS\Desktop\humantalk\cli-tests\prepared\inputs\sample.txt"" ""--server-url"" ""http://127.0.0.1:1/v1"" ""--json"" ""-q""","True","True","1","0.22","Traceback (most recent call last):
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py"", line 1321, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\http\client.py"", line 1367, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\http\client.py"", line 1413, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\http\client.py"", line 1362, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\http\client.py"", line 1122, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\http\client.py"", line 1066, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\http\client.py"", line 1032, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\socket.py"", line 874, in create_connection
+    raise exceptions[0]
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\socket.py"", line 859, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+PermissionError: [WinError 10013] ��һ�ַ���Ȩ�޲������ķ�ʽ����һ�������׽��ֵĳ��ԡ�
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""<frozen runpy>"", line 203, in _run_module_as_main
+  File ""<frozen runpy>"", line 88, in _run_code
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\.venv\Scripts\humantalk.exe\__main__.py"", line 5, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk\cli.py"", line 199, in main
+    a.func(a)
+    ~~~~~~^^^
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk\cli.py"", line 45, in cmd_polish
+    result = p.polish(text)
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk\core.py"", line 95, in polish
+    out, st = self.polish_chunk(k, c.text)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk\core.py"", line 67, in polish_chunk
+    out, problem = self._attempt(text, 0.0)
+                   ~~~~~~~~~~~~~^^^^^^^^^^^
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk\core.py"", line 55, in _attempt
+    out = self.backend.generate(text, temperature=temperature)
+  File ""C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main\humantalk\backends.py"", line 122, in generate
+    resp = json.load(urllib.request.urlopen(req, timeout=self.timeout))
+                     ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py"", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py"", line 487, in open
+    response = self._open(req, data)
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py"", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py"", line 464, in _call_chain
+    result = func(*args)
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py"", line 1350, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py"", line 1324, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [WinError 10013] ��һ�ַ���Ȩ�޲������ķ�ʽ����һ�������׽��ֵĳ��ԡ�>"

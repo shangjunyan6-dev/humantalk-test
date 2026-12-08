@@ -1,0 +1,11 @@
+﻿=== UTF-16 retest ===
+command: humantalk polish inputs/utf16.txt --gguf humantalk-12b-Q8_0.gguf --json -q
+exit_code: 1
+error: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+The CLI printed a Python traceback.
+
+=== unreachable-server retest ===
+command: humantalk polish inputs/sample.txt --server-url http://127.0.0.1:1/v1 --json -q
+exit_code: 1
+error: urllib.error.URLError / WinError 10061 (connection refused)
+The CLI printed a Python traceback. Only the local loopback address was contacted.

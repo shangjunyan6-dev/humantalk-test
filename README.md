@@ -43,4 +43,3 @@ Set-Location 'C:\Users\ASUS\Desktop\humantalk\HumanTalk-zjunlp\HumanTalk-main'
 ## 长文验收
 
 检查 JSON 的 `chunks` 大于 1、`chars_in` 与原文长度匹配、`kept_original` 为 0；对照输出检查标题、代码块、表格顺序，数字与术语，纯代码块是否原样保留，并人工抽查分块边界的语义衔接。当前统计不含每块原文，不能只凭日志证明逐字覆盖。
-
