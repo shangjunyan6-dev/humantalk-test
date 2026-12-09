@@ -1,0 +1,68 @@
+{
+  "dataset": "HumanTalk real 03 long-text diagnostic v1",
+  "source_stage": "03_problem_texts",
+  "status": "prepared_not_run",
+  "cases": [
+    {
+      "case_id": "E-intermediate-s0001",
+      "file": "E-intermediate-s0001.md",
+      "scene": "E_intermediate_doc_translation",
+      "source_file": "HumanTalk-github/data/E_intermediate_doc_translation/03_problem_texts/s0001.md",
+      "source_chars": 7415,
+      "selected_chars": 7415,
+      "selection": "Entire existing 03_problem_texts fragment; copied verbatim.",
+      "source_sha256": "435efea495f7f8d459dc478cf069de9398127fe8fabc2db158fe6d15979e02ee",
+      "input_sha256": "5f6e2e3ea6c929eb4b59b0f92b2a104c34ebdc45d89901d69c669c889e066fac",
+      "chunks_expected_with_6000_limit": "multiple"
+    },
+    {
+      "case_id": "E-intermediate-s0003",
+      "file": "E-intermediate-s0003.md",
+      "scene": "E_intermediate_doc_translation",
+      "source_file": "HumanTalk-github/data/E_intermediate_doc_translation/03_problem_texts/s0003.md",
+      "source_chars": 7404,
+      "selected_chars": 7404,
+      "selection": "Entire existing 03_problem_texts fragment; copied verbatim.",
+      "source_sha256": "cf57f571113d8dd5f4f17bd8732d17bd9548c6c27c12a2456394a95a6e20f86d",
+      "input_sha256": "07ee763635afa9f3bf3e0541f84d79e9c7c11c89c23e6ac1d795319647225331",
+      "chunks_expected_with_6000_limit": "multiple"
+    },
+    {
+      "case_id": "E-intermediate-s0019",
+      "file": "E-intermediate-s0019.md",
+      "scene": "E_intermediate_doc_translation",
+      "source_file": "HumanTalk-github/data/E_intermediate_doc_translation/03_problem_texts/s0019.md",
+      "source_chars": 7384,
+      "selected_chars": 7384,
+      "selection": "Entire existing 03_problem_texts fragment; copied verbatim.",
+      "source_sha256": "51b302e3fbd46f226e40747d275d2337960723531ffdf726cd5684c9d71b9130",
+      "input_sha256": "803d3e19a8b5d6a5f82b9c090c63459e202013781ce9fed96ca149b1fb8548d5",
+      "chunks_expected_with_6000_limit": "multiple"
+    },
+    {
+      "case_id": "A-paper-327",
+      "file": "A-paper-327.md",
+      "scene": "A_paper_translation",
+      "source_file": "HumanTalk-github/data/A_paper_translation/03_problem_texts/327_snargs_for_np_from_unprovability_of_mathematical_theorems_or_how_to_use_the_simp.md",
+      "source_chars": 332504,
+      "selected_chars": 9832,
+      "selection": "Contiguous prefix of source Markdown, ending at an existing blank-line boundary near 10000 chars; no rewriting or duplication.",
+      "source_sha256": "31ab38a5666b928258af9515bac0b0bd2c3de27692c52341daa5dbd6ccc593c6",
+      "input_sha256": "2c55160747cfaceb57d8ee2dad04f8b99315342d478e9e5195809a422d947894",
+      "chunks_expected_with_6000_limit": "multiple"
+    },
+    {
+      "case_id": "A-paper-185",
+      "file": "A-paper-185.md",
+      "scene": "A_paper_translation",
+      "source_file": "HumanTalk-github/data/A_paper_translation/03_problem_texts/185_learning_stabilizer_structure_of_quantum_states_html.md",
+      "source_chars": 206421,
+      "selected_chars": 9751,
+      "selection": "Contiguous prefix of source Markdown, ending at an existing blank-line boundary near 10000 chars; no rewriting or duplication.",
+      "source_sha256": "6cb69f0c947fa20cbf754bc7aa6c0df33e447a1a4e16d0d2eba72ef1df3d7ccf",
+      "input_sha256": "d83556db13b00930facce7071eec8b77d4e8294d312e9d42fec1f0acfb1edde1",
+      "chunks_expected_with_6000_limit": "multiple"
+    }
+  ]
+}
+
