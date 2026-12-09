@@ -1,0 +1,177 @@
+{
+  "run_id": "20261209-142742-59b9f7db",
+  "started_at": "2026-12-09T14:27:42+08:00",
+  "finished_at": "2026-12-09T16:00:00+08:00",
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.6",
+  "backend": "llamacpp",
+  "gguf": "humantalk-12b-Q8_0.gguf",
+  "gguf_size_bytes": 12669642240,
+  "gguf_sha256": null,
+  "backend_startup_seconds": 4.5711,
+  "profiler_seconds": 5534.0166,
+  "inference_seconds": 5531.1102,
+  "case_seconds_sum": 5532.4901,
+  "max_chars": 6000,
+  "retry_enabled": true,
+  "run_errors": [],
+  "inputs": [
+    "efficiency-short.md",
+    "A-paper-185.md",
+    "A-paper-327.md",
+    "E-intermediate-s0001.md"
+  ],
+  "cases": [
+    {
+      "case": "efficiency-short",
+      "status": "completed",
+      "input": "efficiency-short.md",
+      "output": "outputs/efficiency-short.md",
+      "chars_input_file": 352,
+      "chars_output_file": 321,
+      "case_seconds": 41.5519,
+      "chunks": 1,
+      "retried": 0,
+      "kept_original": 0,
+      "chunk_stats": [
+        {
+          "index": 0,
+          "chars_in": 351,
+          "chars_out": 320,
+          "status": "ok",
+          "problems": [],
+          "similarity": 0.745,
+          "seconds": 41.55
+        }
+      ],
+      "attempt_count": 1
+    },
+    {
+      "case": "A-paper-185",
+      "status": "completed",
+      "input": "A-paper-185.md",
+      "output": "outputs/A-paper-185.md",
+      "chars_input_file": 9751,
+      "chars_output_file": 10273,
+      "case_seconds": 1065.4892,
+      "chunks": 3,
+      "retried": 0,
+      "kept_original": 0,
+      "chunk_stats": [
+        {
+          "index": 0,
+          "chars_in": 3140,
+          "chars_out": 3453,
+          "status": "ok",
+          "problems": [],
+          "similarity": 0.825,
+          "seconds": 354.81
+        },
+        {
+          "index": 1,
+          "chars_in": 3916,
+          "chars_out": 4330,
+          "status": "ok",
+          "problems": [],
+          "similarity": 0.813,
+          "seconds": 474.47
+        },
+        {
+          "index": 2,
+          "chars_in": 2691,
+          "chars_out": 2486,
+          "status": "ok",
+          "problems": [],
+          "similarity": 0.717,
+          "seconds": 235.95
+        }
+      ],
+      "attempt_count": 3
+    },
+    {
+      "case": "A-paper-327",
+      "status": "completed",
+      "input": "A-paper-327.md",
+      "output": "outputs/A-paper-327.md",
+      "chars_input_file": 9832,
+      "chars_output_file": 13257,
+      "case_seconds": 3194.3556,
+      "chunks": 2,
+      "retried": 1,
+      "kept_original": 0,
+      "chunk_stats": [
+        {
+          "index": 0,
+          "chars_in": 4374,
+          "chars_out": 4366,
+          "status": "ok",
+          "problems": [],
+          "similarity": 0.981,
+          "seconds": 494.05
+        },
+        {
+          "index": 1,
+          "chars_in": 5456,
+          "chars_out": 8889,
+          "status": "retried",
+          "problems": [
+            "truncated"
+          ],
+          "similarity": 0.564,
+          "seconds": 2699.36
+        }
+      ],
+      "attempt_count": 3
+    },
+    {
+      "case": "E-intermediate-s0001",
+      "status": "completed",
+      "input": "E-intermediate-s0001.md",
+      "output": "outputs/E-intermediate-s0001.md",
+      "chars_input_file": 7415,
+      "chars_output_file": 9364,
+      "case_seconds": 1231.0934,
+      "chunks": 3,
+      "retried": 0,
+      "kept_original": 0,
+      "chunk_stats": [
+        {
+          "index": 0,
+          "chars_in": 3387,
+          "chars_out": 4173,
+          "status": "ok",
+          "problems": [],
+          "similarity": 0.731,
+          "seconds": 551.5
+        },
+        {
+          "index": 1,
+          "chars_in": 3740,
+          "chars_out": 4778,
+          "status": "ok",
+          "problems": [],
+          "similarity": 0.739,
+          "seconds": 626.28
+        },
+        {
+          "index": 2,
+          "chars_in": 283,
+          "chars_out": 408,
+          "status": "ok",
+          "problems": [],
+          "similarity": 0.671,
+          "seconds": 53.14
+        }
+      ],
+      "attempt_count": 3
+    }
+  ],
+  "attempts_file": "attempts.jsonl",
+  "server_log": "local-only",
+  "telemetry_notes": [
+    "backend_startup_seconds measures constructor-to-ready time (process startup plus model load/readiness), not a llama.cpp internal weight-load timer.",
+    "tokens_per_second is recorded only when the OpenAI-compatible response exposes token usage or llama.cpp timings; chars_per_second is the available fallback.",
+    "Resource peaks are added by run-benchmark.ps1 from one-second tracked-process and nvidia-smi samples."
+  ]
+}
+
