@@ -30,7 +30,7 @@
 | 3 | 1 | 91 | 35.8467 | 4.352 | 4.676 |
 | 3 | 2（重试） | 94 | 20.4550 | 7.724 | 4.690 |
 
-六次原始回答均触发 `too_short`。第一次输出共 1542 字符；重试输出共 1328 字符（相对于分块输入总长 8041 字符约 16.5%）。三块最终状态均为 `kept_original`，所以最终文件长度仍为 8045 字符，内容保留原文。原始回答全文保存在 `attempts.jsonl`，最终文件保存在 `outputs/legacy-repetitive-long-8041.md`。
+六次原始回答均触发 `too_short`。第一次输出共 1542 字符；重试输出共 1328 字符（相对于分块输入总长 8041 字符约 16.5%）。三块最终状态均为 `kept_original`，所以最终文件长度仍为 8045 字符，内容保留原文。原始回答全文保存在 `outputs/legacy-repetitive-long-8041-attempts.jsonl`，最终文件保存在 `outputs/legacy-repetitive-long-8041-final.md`。
 
 ## 原始回答核查与原因分析
 
@@ -59,5 +59,4 @@
 - 六次原始模型回答及每次用时/字符数：`outputs/legacy-repetitive-long-8041-attempts.jsonl`
 - CLI 最终输出（失败块回退为原文）：`outputs/legacy-repetitive-long-8041-final.md`
 - 去除本机绝对路径和主机名的结构化运行摘要：`records/longtext-diagnostic-20261208/report.json`
-- 运行日志摘录：`records/longtext-diagnostic-20261208/stdout.log`
 
